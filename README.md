@@ -1,15 +1,15 @@
 # Medical Insurance Cost Prediction  
 ### End-to-End Machine Learning System (Production-Ready)
 
-This project is a **full end-to-end Machine Learning pipeline** designed to predict **medical insurance costs** based on customer demographics and health indicators.
+This project is a full end-to-end Machine Learning pipeline designed to predict medical insurance costs based on customer demographics and health indicators.
 
-The focus of this project goes beyond model training — it demonstrates **real-world ML engineering practices**, including modular code design, logging, exception handling, CI/CD, Dockerization, and cloud deployment on AWS.
+It demonstrates real-world ML engineering practices, including modular code design, logging, exception handling, CI/CD, Dockerization, and cloud deployment on AWS.
 
 ---
 
 ## Problem Statement
 
-Medical insurance charges vary significantly based on factors such as age, BMI, smoking habits, and geographic region. This dataset was used for training the model: https://www.kaggle.com/datasets/mirichoi0218/insurance/data. The objective of this project is to **predict insurance charges** using regression models and deploy the model as a **production-ready web application**.
+Medical insurance charges vary significantly based on factors such as age, BMI, smoking habits, and geographic region. This dataset was used for training the model: https://www.kaggle.com/datasets/mirichoi0218/insurance/data. The objective of this project is to predict insurance charges using regression models and deploy the model as a production-ready web application.
 
 ---
 
