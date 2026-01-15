@@ -18,14 +18,23 @@ Medical insurance charges vary significantly based on factors such as age, BMI, 
 - Performed Exploratory Data Analysis (EDA) and feature engineering
 - Trained and evaluated multiple regression models
 - Built a modular ML pipeline using `scikit-learn`
-  - Data Ingestion: Automated loading of raw data, Train-test split for downstream processing
-  - Data Transformation: Feature engineering, Scaling numerical features, Encoding categorical variables using a preprocessing pipeline
-  - Model Training and Evaluation : Training multiple regression models, Integration with preprocessing using `scikit-learn` Pipelines, Performance comparison using R², MAE, and RMSE (accuracy of testing data 89.17%)
-  - Prediction Pipeline: Separate inference pipeline for real-time predictions, Ensures consistent preprocessing between training and inference (R² score of 96.56%)
-- Model Deployment: Exposed the trained model via a Flask web application
-- Containerized the application using Docker
-- Deployed the application to AWS EC2 using Amazon ECR
-- Automated deployment using GitHub Actions (CI/CD)
+  - Data Ingestion:
+    - Automated loading of raw data
+    - Train-test split for downstream processing
+  - Data Transformation:
+    - Feature engineering, scaled numerical features, encoded categorical variables using a preprocessing pipeline
+  - Model Training and Evaluation:
+    - Trained multiple regression models
+    - Integrated with preprocessing using `scikit-learn` pipelines
+    - Performance comparison using R², MAE, and RMSE (accuracy of testing data was 89.17%)
+  - Prediction Pipeline:
+    - Separated inference pipeline for real-time predictions
+    - Ensured consistent preprocessing between training and inference (R² score of 96.56%)
+- Model Deployment:
+  - Exposed the trained model via a Flask web application
+  - Containerized the application using Docker
+  - Deployed the application to AWS EC2 using Amazon ECR
+  - Automated deployment using GitHub Actions (CI/CD)
 
 ---
 > To avoid ongoing cloud charges:
